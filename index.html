@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Hamza Sajid - Digital Nexus</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- <style>
+       
+    </style> -->
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <h2>Initializing Digital Nexus</h2>
+        <div class="loading-bar">
+            <div class="loading-progress" id="loadingProgress"></div>
+        </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation Dots -->
+    <div class="nav-dots">
+        <div class="nav-dot active" data-section="home"><span class="tooltip">Home</span></div>
+        <div class="nav-dot" data-section="about"><span class="tooltip">About</span></div>
+        <div class="nav-dot" data-section="skills"><span class="tooltip">Skills</span></div>
+        <div class="nav-dot" data-section="projects"><span class="tooltip">Projects</span></div>
+        <div class="nav-dot" data-section="experience"><span class="tooltip">Experience</span></div>
+        <div class="nav-dot" data-section="education"><span class="tooltip">Education</span></div>
+        <div class="nav-dot" data-section="contact"><span class="tooltip">Contact</span></div>
+    </div>
+
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Header -->
+    <header>
+        <a href="#" class="logo">Hamza<span>.</span></a>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="nav-menu" id="navMenu">
+        <div class="nav-close" id="navClose">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Scroll Container -->
+    <div class="scroll-container" id="scrollContainer">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Muhammad Hamza Sajid</h1>
+                    <p>Full-Stack Web & Python Developer</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-element element-1"><i class="fas fa-code"></i></div>
+            <div class="floating-element element-2"><i class="fas fa-mobile-alt"></i></div>
+            <div class="floating-element element-3"><i class="fas fa-laptop-code"></i></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <p>Get to know the digital architect behind the code</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-img">
+                        <img src="https://via.placeholder.com/300x300" alt="Muhammad Hamza Sajid">
+                    </div>
+                    <div class="about-text">
+                        <h3>Digital Architect & Code Craftsman</h3>
+                        <p>I'm a Full-Stack Web & Python Developer Intern with expertise in scalable web, mobile, and
+                            desktop applications. My passion lies in creating innovative digital solutions that bridge
+                            the gap between complex problems and intuitive user experiences.</p>
+                        <p>With a strong foundation in both frontend and backend technologies, I craft seamless
+                            applications that not only function flawlessly but also delight users with their design and
+                            performance.</p>
+                        <ul class="info-list">
+                            <li><i class="fas fa-map-marker-alt"></i> Lahore, Punjab, Pakistan</li>
+                            <li><i class="fas fa-envelope"></i> codx.hamza@gmail.com</li>
+                            <li><i class="fas fa-phone"></i> +92 347 8866012</li>
+                            <li><i class="fas fa-language"></i> English (Professional), Urdu (Native)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Skills</h2>
+                    <p>Technologies I've mastered</p>
+                </div>
+                <div class="skills-container">
+                    <div class="skill-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Frontend Development</h3>
+                        <ul>
+                            <li>Angular</li>
+                            <li>TypeScript</li>
+                            <li>RxJS</li>
+                            <li>Tailwind CSS</li>
+                            <li>Material-UI</li>
+                            <li>Chart.js</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend Development</h3>
+                        <ul>
+                            <li>Node.js</li>
+                            <li>Django</li>
+                            <li>REST API Development</li>
+                            <li>Authentication & Security</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Mobile & Desktop</h3>
+                        <ul>
+                            <li>Ionic</li>
+                            <li>Electron</li>
+                            <li>Cross-Platform Development</li>
+                            <li>PWA Development</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-database"></i>
+                        <h3>Databases</h3>
+                        <ul>
+                            <li>MongoDB</li>
+                            <li>PouchDB</li>
+                            <li>PostgreSQL</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>JavaScript</li>
+                            <li>Python</li>
+                            <li>TypeScript</li>
+                            <li>HTML5 & CSS3</li>
+                        </ul>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fas fa-tools"></i>
+                        <h3>Other Skills</h3>
+                        <ul>
+                            <li>Web Scraping</li>
+                            <li>Pandas</li>
+                            <li>BeautifulSoup</li>
+                            <li>Requests</li>
+                            <li>Git & GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Projects</h2>
+                    <p>Check out some of my work</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fas fa-money-bill-wave"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Costify</h3>
+                            <p>An intuitive and efficient expense manager app with budget alerts and offline support.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">Ionic</span>
+                                <span class="tag">PouchDB</span>
+                                <span class="tag">Chart.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://costify-six.vercel.app/" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="https://github.com/muhammadhamx/costify" target="_blank"><i
+                                        class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Foodify</h3>
+                            <p>A restaurant management app with modules for customers, chefs, and admins to elevate
+                                dining experience.</p>
+                            <div class="project-tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">Chart.js</span>
+                                <span class="tag">TypeScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://foodify-three.vercel.app/floors" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="https://github.com/muhammadhamx/foodify" target="_blank"><i
+                                        class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Drag-and-Drop Node System</h3>
+                            <p>An interactive data visualization canvas with drag-and-drop nodes to visualize
+                                relationships between data elements.</p>
+                            <div class="project-tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">ngx-vFlow</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">TypeScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://ngx-vflow.vercel.app/" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="https://github.com/muhammadhamx/drag-drop-node-system" target="_blank"><i
+                                        class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>HR Management System</h3>
+                            <p>Web app for payroll and HR tasks at CHU de Cocody Hospital with secure, scalable, and
+                                user-friendly interface.</p>
+                            <div class="project-tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">Material-UI</span>
+                                <span class="tag">TypeScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://hr-angular-front.vercel.app/overview" target="_blank"><i
+                                        class="fas fa-external-link-alt"></i> Live Demo</a>
+                                <a href="https://github.com/muhammadhamx/hr-management-system" target="_blank"><i
+                                        class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-img">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>UK Companies Scrapper</h3>
+                            <p>Python tool for automated UK company data extraction and structuring with error handling
+                                and optimized efficiency.</p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">Pandas</span>
+                                <span class="tag">BeautifulSoup</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/muhammadhamx/uk_companyScrapper" target="_blank"><i
+                                        class="fab fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Experience</h2>
+                    <p>My professional journey</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>Python Intern (Software Developer)</h3>
+                            <div class="date">07/2025 - Current</div>
+                            <p><strong>Camden Health</strong> | Lahore, Punjab</p>
+                            <ul>
+                                <li>Building scalable software solutions and automation workflows with Python & Django
+                                    REST framework</li>
+                                <li>Developed UK Companies Scrapper to collect and process structured datasets</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h3>Web Developer</h3>
+                            <div class="date">03/2024 - 07/2025</div>
+                            <p><strong>Freelancer</strong> | Remote</p>
+                            <ul>
+                                <li>Engineered responsive apps with Angular & Node.js, ensuring scalable performance
+                                </li>
+                                <li>Collaborated with teams to deliver full-stack solutions improving user experience
+                                </li>
+                                <li>Delivered REST APIs, integrated payments & real-time sync features</li>
+                                <li>Built cross-platform apps with Angular, Ionic & Electron</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Education</h2>
+                    <p>My academic background</p>
+                </div>
+                <div class="education-container">
+                    <div class="education-card">
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <div class="institution">The Islamia University of Bahawalpur</div>
+                        <div class="date">Expected Graduation: 05/2025</div>
+                        <p><strong>GPA:</strong> 3.05</p>
+                        <p><strong>Location:</strong> Bahawalpur, Punjab</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <p>Feel free to contact me for any project or collaboration</p>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <a href="mailto:codx.hamza@gmail.com">codx.hamza@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <a href="tel:+923478866012">+92 347 8866012</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Lahore, Punjab, Pakistan</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/muhammadhamx" target="_blank">github.com/muhammadhamx</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <div class="container">
+                <div class="social-links">
+                    <a href="https://github.com/muhammadhamx" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/muhammadhamzasajid" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:codx.hamza@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p>&copy; 2023 Muhammad Hamza Sajid. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- <script>
+
+    </script> -->
+</body>
+
+</html>
